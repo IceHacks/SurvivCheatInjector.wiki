@@ -51,7 +51,7 @@ A function called when the user disables the plugin. (You must implement this yo
 A function called when the game ends or is reset. Used for clearing canvases.
 
 ## `this.enabled`
-You must create a getter and setter for the `this.enabled` variable (or rename `this._enabled` to `this.enabled` if you don't need it)
+You can create a getter and setter for the `this.enabled` variable (or just use `this.enabled` if you don't need it)
 
 ## Example Plugin
 Pardon my ES6.
